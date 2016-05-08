@@ -22,6 +22,6 @@ _Example_: #72 Add sign in button
 
 **Controllers**: File names start with an uppercase and so does the controller name. _Example_: BlogController.js 
 
-**Views**: Files start with a lowercase camelCase: _Example_: searchApp.js 
+**Views**: Files start with a lowercase camelCase: _Example_: searchApp.js, searchPage.html 
 
 **Models**: File names are one word, singular form and starts with a capital letter. _Example_: Post.js, Blog.js, etc
